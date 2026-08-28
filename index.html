@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#120817" />
+  <meta name="description" content="A special animated Raksha Bandhan greeting from your Hero Bhaiwa ❤️" />
+  <title>Happy Raksha Bandhan ❤️ | Hero Bhaiwa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loader" class="loader">
+    <div class="loader-rakhi">🪢</div>
+    <div class="loader-title">A little surprise for you...</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb1"></span><span class="orb orb2"></span><span class="orb orb3"></span>
+  </div>
+  <div id="particles" aria-hidden="true"></div>
+  <div id="balloons" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">🪢 <span>Raksha Bandhan</span></div>
+    <button id="musicBtn" class="music-btn" type="button" aria-label="Play music">
+      <span class="music-icon">♪</span><span id="musicText">Music</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <div class="hero-copy">
+        <div class="eyebrow">FOR MY BEAUTIFUL SISTERS ✨</div>
+        <h1>Happy Raksha<br><span>Bandhan</span> ❤️</h1>
+        <p class="hero-sub">Ek chhoti si website… mere taraf se, sirf tum sab ke liye. 🫶🏻</p>
+        <button class="primary-btn" id="startBtn">Open My Surprise <span>🎁</span></button>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <div class="glow-ring"></div>
+        <div class="hero-photo-card">
+          <img src="images/photo3.jpg" alt="My photo" />
+          <div class="photo-sticker">Tera Hero Bhaiwa 😎❤️</div>
+        </div>
+      </div>
+      <div class="scroll-hint">SCROLL TO OPEN THE MEMORIES <span>↓</span></div>
+    </section>
+
+    <section class="section intro reveal" id="surprise">
+      <div class="section-kicker">ONE THING I WANT TO SAY</div>
+      <h2>Kuch baatein… dil se. ❤️</h2>
+      <div class="letter">
+        <div class="letter-pin">📌</div>
+        <p class="typing" id="letterText"></p>
+      </div>
+    </section>
+
+    <section class="section gallery-section reveal">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker">THE HERO GALLERY</div>
+          <h2>Bas meri achhi wali photos 😎</h2>
+        </div>
+        <div class="gallery-count"><span id="currentPhoto">01</span> / 06</div>
+      </div>
+
+      <div class="gallery">
+        <button class="gallery-arrow prev" id="prevBtn" aria-label="Previous photo">←</button>
+        <div class="gallery-stage">
+          <div class="gallery-glass"></div>
+          <img id="galleryImage" src="images/photo1.jpg" alt="My memory" />
+          <div class="caption-card">
+            <span class="caption-mini">PHOTO • <span id="photoNumber">01</span></span>
+            <h3 id="captionTitle">Tera Hero Bhaiwa 😎❤️</h3>
+            <p id="captionText">Bhai hoon… thoda stylish hona to banta hai na? 😂</p>
+          </div>
+        </div>
+        <button class="gallery-arrow next" id="nextBtn" aria-label="Next photo">→</button>
+      </div>
+      <div class="swipe-note">Swipe / use the arrows • Har photo ka apna mood ✨</div>
+    </section>
+
+    <section class="section message-grid reveal">
+      <article class="message-card warm">
+        <span class="card-icon">🤲🏻</span>
+        <div class="section-kicker">MY DUA</div>
+        <h3>Tum sab hamesha khush aur salamat raho. ❤️</h3>
+        <p>Hamesha haste raho, muskurate raho aur zindagi mein bahut aage jao. 🫶🏻</p>
+      </article>
+
+      <article class="message-card dark">
+        <span class="card-icon">🎓</span>
+        <div class="section-kicker">ABHI TOH...</div>
+        <h3>Abhi main padh raha hoon…</h3>
+        <p>Isliye mere paas abhi tum logon ko dene ke liye kuch khaas nahi hai. 🥹</p>
+      </article>
+
+      <article class="message-card gold">
+        <span class="card-icon">💸</span>
+        <div class="section-kicker">BUT ONE DAY...</div>
+        <h3>Jis din kamane lagunga, bata dena kya chahiye. ❤️</h3>
+        <p>Us din “bhai kuch nahi chahiye” mat bolna… list ready rakhna. 😂</p>
+      </article>
+
+      <article class="message-card rose">
+        <span class="card-icon">🫶🏻</span>
+        <div class="section-kicker">MERI BHI EK WISH</div>
+        <h3>Mujhe bhi ek cheez chahiye…</h3>
+        <p>Bas woh paane mein mujhe support karna. Baaki sab main sambhal lunga. ❤️</p>
+      </article>
+    </section>
+
+    <section class="section future reveal">
+      <div class="future-inner">
+        <div class="floating-rakhi">🪢</div>
+        <div class="section-kicker">FUTURE KI BAATEIN HAIN 😌</div>
+        <h2>Abhi se itna serious kyun hona? 😂</h2>
+        <p>Future ki baatein future mein dekhenge. Filhaal bas haste raho, muskurate raho…</p>
+        <div class="big-line">Aur kabhi-kabhi mujhe yaad bhi kar liya karo. 🥹❤️</div>
+      </div>
+    </section>
+
+    <section class="section funny reveal">
+      <div class="money-rain" aria-hidden="true">💸 💵 💰 💸 💵 💰</div>
+      <div class="section-kicker">IMPORTANT ANNOUNCEMENT 🚨</div>
+      <h2>Paise aap log bhejo…</h2>
+      <p class="funny-main">Kyuki main to chhota hoon na! 😂</p>
+      <button class="cash-btn" id="cashBtn">Samjhe ki nahi? 😎💸</button>
+      <div id="cashMessage" class="cash-message">Bhai ka budget: ₹0 😭<br>Behnon ka budget: <strong>UNLIMITED</strong> 😂</div>
+    </section>
+
+    <section class="section finale reveal">
+      <div class="finale-stars"></div>
+      <div class="finale-photo">
+        <img src="images/photo6.jpg" alt="My final photo" />
+      </div>
+      <div class="section-kicker">ONE LAST THING</div>
+      <h2>Bas ek hi dua hai…</h2>
+      <p class="final-message">Tum sab hamesha khush raho,<br>salamat raho,<br>aur yunhi haste-muskurate raho. ❤️</p>
+      <div class="signature">— Tumhara Hero Bhaiwa 😎🫶🏻</div>
+      <button class="replay-btn" id="replayBtn">Replay Memories ↻</button>
+    </section>
+  </main>
+
+  <footer>Made with ❤️, thodi si bakchodi 😂 & lots of love.</footer>
+
+  <audio id="bgMusic" loop preload="metadata">
+    <source src="music/raksha-bandhan.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
